@@ -1,0 +1,18 @@
+[04-Jun-2025 16:34:14 UTC] PHP Warning:  require(/home/v5e3uh6e76ol/public_html/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php): Failed to open stream: No such file or directory in /home/v5e3uh6e76ol/public_html/vendor/composer/autoload_real.php on line 41
+[04-Jun-2025 16:34:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/v5e3uh6e76ol/public_html/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/v5e3uh6e76ol/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/v5e3uh6e76ol/public_html/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/v5e3uh6e76ol/public_html/vendor/autoload.php(25): ComposerAutoloaderInit2b6ee21ed252fb50eba5eb100acbf4eb::getLoader()
+#2 /home/v5e3uh6e76ol/public_html/index.php(23): require('/home/v5e3uh6e7...')
+#3 {main}
+  thrown in /home/v5e3uh6e76ol/public_html/vendor/composer/autoload_real.php on line 41
+[04-Jun-2025 16:34:17 UTC] PHP Warning:  require(/home/v5e3uh6e76ol/public_html/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php): Failed to open stream: No such file or directory in /home/v5e3uh6e76ol/public_html/vendor/composer/autoload_real.php on line 41
+[04-Jun-2025 16:34:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/v5e3uh6e76ol/public_html/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/v5e3uh6e76ol/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/v5e3uh6e76ol/public_html/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/v5e3uh6e76ol/public_html/vendor/autoload.php(25): ComposerAutoloaderInit2b6ee21ed252fb50eba5eb100acbf4eb::getLoader()
+#2 /home/v5e3uh6e76ol/public_html/index.php(23): require('/home/v5e3uh6e7...')
+#3 {main}
+  thrown in /home/v5e3uh6e76ol/public_html/vendor/composer/autoload_real.php on line 41
+[21-Jun-2025 08:00:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 10485760 bytes) in /home/v5e3uh6e76ol/public_html/vendor/composer/autoload_classmap.php on line 41438
+[21-Jun-2025 08:00:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 10485760 bytes) in /home/v5e3uh6e76ol/public_html/vendor/symfony/error-handler/Error/FatalError.php on line 19
